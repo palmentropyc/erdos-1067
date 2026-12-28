@@ -1,0 +1,16 @@
+1. unions of k-connected sets
+   k=2: 7510 pairs with at least k common vertices, all unions k-connected
+   control: 17 of 554 pairs with k-1 common vertices have a union that is not k-connected, for example ([0, 1, 5], [0, 3, 6])
+   k=3: 10850 pairs with at least k common vertices, all unions k-connected
+   control: 12 of 812 pairs with k-1 common vertices have a union that is not k-connected, for example ([0, 3, 4, 5], [2, 3, 4, 6])
+2. the set R of Lemma 6 (ii)
+   260 cases, R is k-connected in all of them
+   control: 631 sets W* that are connected but not k-connected, for 369 of them R is not k-connected, for example W* and the two members ([('U', 0), ('U', 1), 1, 3, 4, 5], [[0, 1, 3], [0, 1, 5]])
+3. the set R of Lemma 6 (iii)
+   1968 cases, R is k-connected in all of them
+   control: 62 families that are linked, but not after the deletion of one vertex, and R is not 2-connected, for example [[0, 1, 6], [0, 3, 5], [0, 1, 7]]
+4. the colouring (g, e) of section 4
+   14514 edges, 3442 of them inside a member earlier than both ends: always proper
+   control: with h constant 51 edges are monochromatic, first (3, 7)
+   control: with g alone 767 edges are monochromatic, first (0, 9)
+all tests passed
